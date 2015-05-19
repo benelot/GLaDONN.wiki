@@ -97,7 +97,7 @@ For painting, you will need white paint and black paint. Now GlaDOS is not black
 
 I painted the white first because black covers white better than white covers black. I have also added a few renders to the pictures to give you an idea what parts to paint what colors.
 
-## Step 3: Assemble the base
+## STEO 3: Assemble the base
 
 Use a M8 bolt and several washers to pressfit both 608 bearings into the base. You might hear the base crack a little. The bearings need to fit tight, but don't need to jam. If there is too little room, file the holes a bit to make more space.
 
@@ -125,96 +125,90 @@ Test again. You can never be too sure.
 
 The base is now finished.
 
-STEP 4: Assemble the body of GLaDONN
+## STEP 4: Assemble the body of GLaDONN
 
-Glue 2 M8 nuts in the tube. Use plenty of strong glue (such as 2 component epoxy glue) to glue the nuts in the tube. These will hold the full weight of the lamp.
+Glue 2 M8 nuts in the tube. Use plenty of strong glue (such as 2 component epoxy glue) to glue the nuts in the tube. These will hold the full weight of the it.
 
 Attach tube to back with 2 M4 nuts, cut exactly to size.
 
-Attach round servo plate to rotation. Be careful not to break the part. you might want to drill the holes so that the screws are barely catching. This part is fragile.
+Attach round servo plate to rotation. Be careful not to break the part. You might want to drill the holes so that the screws are barely catching. This part is fragile.
 
-Put wired Led in head (only if you want the eye to light up)
+Put wired LED in head (only if you want the eye to light up)
 
-Attach heatsink to the eye led. This is just a precaution. the eye is powered with a fraction of the power of the main lights.
+Attach heatsink to the eye lED. This is just a precaution. The eye is powered with a fraction of the power of the main lights.
 
 Attach pushrod to head servo. You don't want to attach this pushrod when the servo is already glued in place.
 
-Put (and glue) servo in rotation
+Put (and glue) servo in rotation and attach pushrod large to the bottom servo.
 
-attach pushrod large to the bottom servo.
-
-Attach servo to moving arm using the servoclamp
+Attach servo to moving arm using the servoclamp.
 
 Put other servo in bottom and to hold the rotation in place. The servo needs to be 'up side down' to make the moving arm and the rotation line up.
 
 Attach rotation to bottom with the screw and maybe a dot of glue.
 
-Place the junction box on the rotation to cover up the screw holes an mounting holes junction box
+Place the junction box on the rotation to cover up the screw holes an mounting holes junction box.
 
 Mount head to rotation with 2 self locking M3 nuts and 2 M3 countersunk screws.
 
 Attach head pushrod to head using a tiny screw.
-STEP 7: WIRE THE ASSEMBLIES
-You could skip this step if you don't want to power any systems below the base.
+
+## STEP 5: Wire the assemblies
 
 I do however advice to put wires between the back and the moving arm. In the game, there are clearly wires running there.
 
-To make this arm function, you will need to put wires from the base, through the internals, through the back and to the moving arm. From here it can be spread to the 3 servo's and the eye. In total there need to be 11 wires running from top to bottom. Most of these wires are black, but there are several wires that are a yellow orange color.
+To make this arm function, you will need to put wires from the base, through the internals, through the back and to the moving arm. From here it can be spread to the 3 servos and the eye. In total there need to be 11 wires running from top to bottom. Most of these wires are black, but there are several wires that are a yellow orange color.
 
 I put connectors between the internals and the back. It is also possible to solder the wires there or even better, just use wires that are long enough (everything seems more logical when you are looking back on it).
 
-at this point you can attach the back to the internals and the internals to the moving arm. you now have a complete arm.
-STEP 8: PUTTING IT ALL TOGETHER
-Connect the mains side of the power supply and the led driver to each other. This way the fans will turn on together with the lights.
+At this point you can attach the back to the internals and the internals to the moving arm. You now have a complete arm.
+
+## STEP 6: Put it all together
+
+Connect the mains side of the power supply and the LED driver to each other. This way the fans will turn on together with the lights.
 
 You where built with a brain, use it. I am not responsible for any harm or damage done to you or others and your surroundings by this lamp/arm. Electricity can kill you if you don't know what you re doing.
 
 !! I strongly advice against modifying power supplies. I needed to do this do make everything fit !! Just try to find a power supply that fits.
 
-put all of the electronics in the base. check if wires can't short.
+Put all of the electronics in the base. Check if wires can't short.
 
-mount the arm to the base. Put the threaded rod though the base and then put several nuts in place. Depending on the type of arm you printed, you need to add a gear to the top of the threaded rod.
+Mount the arm to the base. Put the threaded rod though the base and then put several nuts in place. Depending on the type of arm you printed, you need to add a gear to the top of the threaded rod.
 
-mount the mounting plate to a (preferably your own) ceiling. I modified the design of the mounting plate so that it is physically possible to put in the screws. It took me a good part of two hours to mount my lamp.
+Mount the mounting plate to a (preferably your own) ceiling. I modified the design of the mounting plate so that it is physically possible to put in the screws. It took me a good part of two hours to mount my lamp.
 
 Attach wires and then attach the lamp to the mounting plate. You should now have a functioning GlaDOS lamp. Congratulations, your life is now a bit more awesome.
 
-STEP 9: ENJOY
+STEP 7:  Enjoy
 Putting all this effort in a project won't do you any good if you can't enjoy it.
 
 Sadly for me, I was hoping by now the arm would be moving properly. But having a fire hazard lighting my room wouldn't really make me comfortable. Safety above all. I still got an amazing lamp out of it.
 
 The lamp is more than sufficient to light my room. It is brighter than my previous store bought lamp. All I'm waiting for is some fat joke to come from the lamp.
 
-STEP 10: FINAL THOUGHTS
-So many thing have not gone the way I planned, that I can fill an entire instructable just with those lessons.
-
-The biggest problem I faced was a giant shortage of time. This project has taken me a month start to finish. I would have had a far better result if I had taken a few months more for it all. The rush was for entering the UP! contest.
+## Additional thoughta
+So many things have not gone the way I planned, that I can fill an entire instructable just with those lessons.
 
 Not testing the electronics was one of my bigger mistakes. Finding out that components just can't handle the power really sucks if you have the arm in final assembly and are two days until your deadline. I was never much for making an experimental setup, but these electronics where madness even to my standards.
 
 8x 3W might be a bit of overkill. This will light a room twice as big as my room and still be too bright. 1W would probably have been a better choice. When I rebuild it, I will probably swap the 3W for 1W leds. 1W only produces half of the light.
 
-Using the cheapest of cheap servo's has really been a letdown. All of the parts that did move either had way to little strength, of where shaky. I had no time to order proper servo's, and even if I had, I would have still probably bought cheap servo's. When I do rebuild the arm with proper electronics, I will most certainly upgrade the servo's.
+Using the cheapest of cheap servos has really been a letdown. All of the parts that did move either had way to little strength, of where shaky. I had no time to order proper servos, and even if I had, I would have still probably bought cheap servos. When I do rebuild the arm with proper electronics, I will most certainly upgrade the servos.
 
-Not planning most thing has caused me to seriously misjudge a lot of thing. If I had simulated the parts, I would have found out that 1kg was not enough, and I would have found out that I needed more than 1 weekend and 1 printer to print the parts. Also I could have figured out that painting would take more than one week if I had planned everything. Things still might not have gone completely as planned, but a lot of the large problems in this project could have been prevented.
-
-Looking back on it all almost makes me regret ever starting it. I don't though cause even if I haven't reached my initial result. I still got one of the coolest lamps in existence. Plus most lessons are learned while making mistakes. You haven't failed if you have made a mistake, you have just found a way how not to do it.
+Not planning most things has caused me to seriously misjudge a lot of things. If I had simulated the parts, I would have found out that 1kg was not enough, and I would have found out that I needed more than 1 weekend and 1 printer to print the parts. Also I could have figured out that painting would take more than one week if I had planned everything. Things still might not have gone completely as planned, but a lot of the large problems in this project could have been prevented.
 
 In the pictures below some of the old parts that are useless without a working GlaDOS controller.
-STEP 11: WHAT I AM DOING TO GET IT MOVING
-After all of the interest, and because I already had this time planned for continuing on this lamp. I already started to implement some of the necessary fixes. So don't worry, I haven't given up hope on this and are busy working on making it move.
 
 The problems that needed to be fixed:
 The 7805 voltage regulator overheated from room temperature to lava faster than... I don't even know a good reference for this;
-Most (all) of the servo's were too weak;
+Most (all) of the servos were too weak;
 Some parts in the base were too weak;
 The electronics wouldn't fit in the base.
-The 7805 has a simple but impractical fix. Insert PC power supply. PSU's are the sledgehammers of the electronics world. If they don't fix a power supply problem, start screaming and running in circles.
+The 7805 has a simple but impractical fix. Insert PC power supply. PSUs are the sledgehammers of the electronics world. If they don't fix a power supply problem, start screaming and running in circles.
 
-To fix the servo problem, I ordered decedent servo's. Some of these are the kind of thing that were almost used in Godzilla. Here is where I discovered that analog will really not do. Go digital. I still haven't received all of the servo's. But I already tested the ones in the base and the main arm. The main arm now works. The gears in the base needed some work.
+To fix the servo problem, I ordered decedent servos. Some of these are the kind of thing that were almost used in Godzilla. Here is where I discovered that analog will really not do. Go digital. I still haven't received all of the servos. But I already tested the ones in the base and the main arm. The main arm now works. The gears in the base needed some work.
 
-In the base, the gears were spreading and skipping. Also the ratio on the gears allowed for a ridiculous speed on the arm. I redesigned the gears so that they have a 1:1 ratio. Also I added parts that keep them from spreading. The gear assembly now requires 3 printed parts, 1 608 bearing, 1 624 bearing and a M4 screw. For the base itself being too weak, don't fear. I slightly reinforced (or will, depending on when you read this) some parts, but most of my fractures were due to wrong printer setting (in my case old firmware for PLA). Other parts were printed stronger.
+In the base, the gears were spreading and skipping. Also the ratio on the gears allowed for a ridiculous speed on the arm. I redesigned the gears so that they have a 1:1 ratio. Also I added parts that keep them from spreading. The gear assembly now requires 3 printed parts, 1 608 bearing, 1 624 bearing and a M4 screw. For the base itself being too weak, don't fear. I slightly reinforced some parts, but most of my fractures were due to wrong printer setting (in my case old firmware for PLA). Other parts were printed stronger.
 
 Also I did a re-redesign of the base, To power and control everything outside of the base. This resolves a ridiculous space problem, allows for better cooling and makes it easier to swap components and electronics, not to mention uploading on the arduino will be a lot easier. Drawback is that there are wires coming from the base, and it isn't self contained anymore.
 
@@ -229,17 +223,8 @@ To make this lamp you will need a printer that is comfortable printing with a lo
 
 Also you will need some skills electronics and be comfortable using power from the mains. Also you will need a LOT of time. Printing alone will set you back at least 40 hours.
 
-STEP 1: UPDATES
-
-
 Expect some parts to be slightly modified. I am continuing to find small problems is some parts (mainly the base). I have already replaced the base drive train (mostly gears) over four times before I got to a solution that could handle the raw strength.
 
-For everyone that is speculating whatever is wrong with the electronics. I already knew what the problem was way before I posted this. I tried containing everything in the base. There only was a 12V line in the base. I used a 7805 to create the 5V from the 12V. This part dissipates every volt that is above 5V, all the way up to 1A. I slightly underestimated the current that some servo's could draw. The 7805 is the part that heats up to dangerous temperatures in no time at all. For any of you concerned that there are some serious problems, there are not. I am already busy working with (not just on) the solution.
+For everyone that is speculating whatever is wrong with the electronics. I already knew what the problem was way before I posted this. I tried containing everything in the base. There only was a 12V line in the base. I used a 7805 to create the 5V from the 12V. This part dissipates every volt that is above 5V, all the way up to 1A. I slightly underestimated the current that some servos could draw. The 7805 is the part that heats up to dangerous temperatures in no time at all. For any of you concerned that there are some serious problems, there are not. I am already busy working with (not just on) the solution.
 
 Those of you that wanted all of the electronics to fit in the base, I've got some good news and some bad news. Bad news, I'm postponing any attempts indefinitely. Good news is, I've got a much better solution. By placing the electronics outside of the base, I created a lot more room for them.
-
-Thing I will and won't do:
-- I will make this thing move;
-- I will make this thing controllable by the controller that you have seen in the final thoughts;
-- I might do a tracking system at some point, purely out of curiosity, but such things take tons of time, and I do not have any idea yet how to do it. The idea interests me, but doing it seems like a TON of work;
-- I will NOT make her talk, The last thing I want her to do is make fat jokes.
