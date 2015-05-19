@@ -1,0 +1,1 @@
+This page collects information about artificial consciousness.
