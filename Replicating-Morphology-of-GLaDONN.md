@@ -1,118 +1,51 @@
-This was first intended to be an instructable on how to make a fully 3d printable GlaDOS robotic arm lamp that can also move. Due to some shortage in time and other project that I need to continue on (my SLS printer) I will share everything I have thus far that works properly. When I finally figure out how to make this thing moving without all the electronics heating up to 100°C, you will be the first to know.
+## Requirements
+* Skills
+    * Knowledge of electronics
+    * Knowledge of c++ programming on micro controllers
+* Materials
+    * At least 2kg of 3D printing filament (note that in the picture you see a 1kg spool, trust me that that isn't enough);
+    * 2 M3 countersunk screw (16mm);
+    * 2 M3 self locking nut;
+    * 13 M4 Cylinder head hexagon socket screw (16mm);
+    * 5? M4 Cylinder head hexagon socket screw (30mm);
+    * 12 M4 nuts;
+    * 32 M4 countersunk screw (16mm);
+    * 4-6 M8 nuts (depending on the type you are making);
+    * 1 M8 90mm piece of threaded rod;
+    * 3 M8 washers;
+    * (A bag of scavenged tiny screws from electronics or another source of tiny screws;)
+* Electronics
+    * 1 12V power source;
+    * 2 40mm fans;
+    * 8 super LEDs (3W or 1W) in the white of your choice (I used 3W warm white);
+    * 1 LED driver to match the need for your 8 super LEDs
+    * 8 heatsinks for the LEDs in the ring;
+    * 3 micro servos; (2 can be 1kgcm, but one has to be as strong as possible (preferably 2kgcm to 3kgcm)
+    * 1 normal servo; (3.5kgcm is too little, 6-8kgcm would be better)
 
-Because this was first intended to be a fully functioning robot arm, some of the instructions include wiring. If you do not plan to use this as a moving arm, I have also designed parts to replace the servo's and moving parts. With this, you can skip most of the wiring and only use it as a lamp.
-
-To make this lamp you will need a printer that is comfortable printing with a lot of support material. The design isn't supportless and is quite hard to print. I used a UP! 3D printer, that is more than capable enough printing with support material. All of the parts are designed around the maximum build sizes of the UP!.
-
-Also you will need some skills electronics and be comfortable using power from the mains. Also you will need a LOT of time. Printing alone will set you back at least 40 hours.
-
-A special thanks to Almteq in the Netherlands for letting me borrow first one UP!, and letting me borrow 2(!) UP!s when one couldn't get the job done fast enough with just one. Without you guys, this project wouldn't have been possible.
-
-EDIT:
-Okay, here's the deal. You seem to want to see this thing moving, and I seem to want to win an UP! printer of my own. This is what we are going to do. You help me win an UP! in the contest, and I will do everything in my power to make this thing move as soon as possible. The deadline for the contest is too soon for me to do it before the contest, so make me win, and I will make this thing move.
-STEP 1: UPDATES AND Q&A
-
-Edit:
-
-Lets start by thanking everyone for helping me win the UP! contest. I won... can you believe it. Without your support this would not have been possible.
-
-As promised I have released all of the source files. You can find them on my thingiverse page. If someone wants the schematics and the firmware, I can upload them, but the program is really simple. It measures the potmeters, remaps the values to servo angles and transmits those angles to the servo's.
-
-Now for the sad part. I have completed this project. I will no longer be working on this project. This is where you guys come in. My electronics and programming skills are limited. I have heard you guys talk of some amazing ideas, and I really want to see some of them working. So go modify the parts to your needs, print and make this GlaDOS even more awesome than it already is. Amaze me.
-
-Dragonator out.
-
-end of edit
-
-After all of the interest, I have devoted a page of my instructable for personal updates, comments and answers for some questions.
-
-First things first, Where you can and can't expect me. I am not on reddit, tumblr, twitter, google plus or any other social media. Places where you will find me is here (instructables), thingiverse (also as dragonator) and on youtube (as ytecinventions). Right now, I will not use any other medium to publish or comment on.
-
-Expect some parts to be slightly modified. I am continuing to find small problems is some parts (mainly the base). I have already replaced the base drive train (mostly gears) over four times before I got to a solution that could handle the raw strength.
-
-For everyone that is speculating whatever is wrong with the electronics. I already knew what the problem was way before I posted this. I tried containing everything in the base. There only was a 12V line in the base. I used a 7805 to create the 5V from the 12V. This part dissipates every volt that is above 5V, all the way up to 1A. I slightly underestimated the current that some servo's could draw. The 7805 is the part that heats up to dangerous temperatures in no time at all. For any of you concerned that there are some serious problems, there are not. I am already busy working with (not just on) the solution.
-
-Those of you that wanted all of the electronics to fit in the base, I've got some good news and some bad news. Bad news, I'm postponing any attempts indefinitely. Good news is, I've got a much better solution. By placing the electronics outside of the base, I created a lot more room for them.
-
-Thing I will and won't do:
-- I will make this thing move;
-- I will make this thing controllable by the controller that you have seen in the final thoughts;
-- I might do a tracking system at some point, purely out of curiosity, but such things take tons of time, and I do not have any idea yet how to do it. The idea interests me, but doing it seems like a TON of work;
-- I will NOT make her talk, The last thing I want her to do is make fat jokes.
-
-Q & A
-
-Why isn't there a video?
-There is a video in the page above dummy, Go watch it right now.
-
-Is there going to be a video if you do not win?
-See the question above.
-
-Is this thing for sale?
-No it isn't. Also I can't be commissioned to make one, I am way too busy as it is. I might be persuaded to make and sell garage kits if I win, but for that I will need an UP! of my own.
-
-Can I (and with that I mean you guys) post this on shapeways?
-Yes. As long as you credit to the original source, you can. I was trying to convert these to a size that would be reasonable for shapeways, but I don't have the time for it.
-
-Will you post the source files?
-It's the end of the UP! contest and the closure of the lamps and lighting contest, so there is no reason to hold on to these files any longer. I have put them on my thingiverse page. Happy tinkering.
-
-Why don't you just use a fan to cool the electronics?
-Two reasons, One: There simply isn't enough room in the base. Two: Electronics heating up that dramatically is usually a sign of things being wrong.
-
-(PS. to everyone that showed me that glados look like a bound, upside down woman... Thanks for that image, I now have a bound woman on my ceiling. Just great)
-STEP 2: WHAT WILL YOU NEED
-To build a complete arm the way I did it, you will need:
-
-tools:
-- A 3D printer (I used a borrowed UP!);
-- Files (the metal ones, not the digital ones);
-- Some basic screwdrivers and pliers;
-- Soldering iron;
-
-Materials:
-- At least 2kg of 3D printing filament (note that in the picture you see a 1kg spool, trust me that that isn't enough);
-- 2 M3 countersunk screw (16mm);
-- 2 M3 self locking nut;
-- 13 M4 Cylinder head hexagon socket screw (16mm);
-- 5? M4 Cylinder head hexagon socket screw (30mm);
-- 12 M4 nuts;
-- 32 M4 countersunk screw (16mm);
-- 4-6 M8 nuts (depending on the type you are making);
-- 1 M8 90mm piece of threaded rod;
-- 3 M8 washers;
-- A bag of scavenged tiny screws from electronics or another source of tiny screws;
-
-Electronics:
-- 1 12V power source;
-- 2 40mm fans;
-- 8 super leds (3W or 1W) in the white of your choice (I used 3W warm white);
-- 1 Led driver to match the need for your 8 super Leds
-- 8 heatsinks for the leds in the ring;
-
-
-Optional electronics that might be useful for making it all a bit more awesome
-- 3 micro servo's; (2 can be 1kgcm, but one has to be as strong as possible (preferably 2kgcm to 3kgcm)
-- 1 normal servo; (3.5kgcm is too little, 6-8kgcm would be better)
-
-All of the servo's need to be digital. Analog is too weak and too shaky;
+All of the servos need to be digital. Analog is too weak and too shaky;
 
 - 3 608 bearings
 - 1 624 bearing
-- 1 super led (3W or 1W) in orange for the eye (I used a dialed down 3W to have less heat buildup);
-- 1 heatsink for the led in the head;
+- 1 super LED (3W or 1W) in orange for the eye (I used a dialed down 3W to have less heat buildup);
+- 1 heatsink for the LED in the head;
 - Lots and lots and lots of wire, most of it black;
-
-Painting materials:
-- Wet and dry sandpaper (around 600 grit size);
-- paintbrushes in various sizes;
-- Plastic primer;
-- Filler primer;
-- Paint in satin white and black;
-- masking tape
-- pieces of iron wire
+* Tools
+    * A 3D printer
+    * Metal Files
+    * Soldering Iron
+    * Screwdrivers and other basic tools
+* Painting materials:
+    * Wet and dry sandpaper (around 600 grit size);
+    * paintbrushes in various sizes;
+    * Plastic primer;
+    * Filler primer;
+    * Paint in satin white and black;
+    * masking tape
+    * pieces of iron wire
 
 And most of all, a lot of time.
+
 STEP 3: START PRINTING
 First things first you will need to start printing. You can download all the needed parts from the thingiverse page:
 I have put two zip files in the download, one for a moving arm, and one for a stationary arm.
@@ -283,3 +216,27 @@ In the base, the gears were spreading and skipping. Also the ratio on the gears 
 Also I did a re-redesign of the base, To power and control everything outside of the base. This resolves a ridiculous space problem, allows for better cooling and makes it easier to swap components and electronics, not to mention uploading on the arduino will be a lot easier. Drawback is that there are wires coming from the base, and it isn't self contained anymore.
 
 I did get every axis to move with the controller. Because there is 3 meters of wire on both the controller side and the lamp side, all that the breadboard contains is wires and capacitors. Every wire that goes somewhere is connected to a capacitor. Most of them help.
+
+
+This was first intended to be an instructable on how to make a fully 3d printable GlaDOS robotic arm lamp that can also move.
+
+Because this was first intended to be a fully functioning robot arm, some of the instructions include wiring.
+
+To make this lamp you will need a printer that is comfortable printing with a lot of support material. The design isn't supportless and is quite hard to print. All of the parts are designed around the maximum build sizes of the UP!.
+
+Also you will need some skills electronics and be comfortable using power from the mains. Also you will need a LOT of time. Printing alone will set you back at least 40 hours.
+
+STEP 1: UPDATES
+
+
+Expect some parts to be slightly modified. I am continuing to find small problems is some parts (mainly the base). I have already replaced the base drive train (mostly gears) over four times before I got to a solution that could handle the raw strength.
+
+For everyone that is speculating whatever is wrong with the electronics. I already knew what the problem was way before I posted this. I tried containing everything in the base. There only was a 12V line in the base. I used a 7805 to create the 5V from the 12V. This part dissipates every volt that is above 5V, all the way up to 1A. I slightly underestimated the current that some servo's could draw. The 7805 is the part that heats up to dangerous temperatures in no time at all. For any of you concerned that there are some serious problems, there are not. I am already busy working with (not just on) the solution.
+
+Those of you that wanted all of the electronics to fit in the base, I've got some good news and some bad news. Bad news, I'm postponing any attempts indefinitely. Good news is, I've got a much better solution. By placing the electronics outside of the base, I created a lot more room for them.
+
+Thing I will and won't do:
+- I will make this thing move;
+- I will make this thing controllable by the controller that you have seen in the final thoughts;
+- I might do a tracking system at some point, purely out of curiosity, but such things take tons of time, and I do not have any idea yet how to do it. The idea interests me, but doing it seems like a TON of work;
+- I will NOT make her talk, The last thing I want her to do is make fat jokes.
