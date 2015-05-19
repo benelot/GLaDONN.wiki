@@ -21,15 +21,12 @@
     * 1 LED driver to match the need for your 8 super LEDs
     * 8 heatsinks for the LEDs in the ring;
     * 3 micro servos; (2 can be 1kgcm, but one has to be as strong as possible (preferably 2kgcm to 3kgcm)
-    * 1 normal servo; (3.5kgcm is too little, 6-8kgcm would be better)
-
-All of the servos need to be digital. Analog is too weak and too shaky;
-
-- 3 608 bearings
-- 1 624 bearing
-- 1 super LED (3W or 1W) in orange for the eye (I used a dialed down 3W to have less heat buildup);
-- 1 heatsink for the LED in the head;
-- Lots and lots and lots of wire, most of it black;
+    * 1 normal servo; (3.5kgcm is too little, 6-8kgcm would be better) (All of the servos need to be digital. Analog is too weak and too shaky. Understand why: http://www.futaba-rc.com/servos/digitalservos.pdf)
+    * 3 608 bearings
+    * 1 624 bearing
+    * 1 super LED (3W or 1W) in orange for the eye (I used a dialed down 3W to have less heat buildup);
+    * 1 heatsink for the LED in the head;
+    * Lots and lots and lots of wire, most of it black;
 * Tools
     * A 3D printer
     * Metal Files
