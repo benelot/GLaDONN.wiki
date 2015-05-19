@@ -35,6 +35,7 @@
 * Painting materials:
     * Wet and dry sandpaper (around 600 grit size);
     * paintbrushes in various sizes;
+    * Colors
     * Plastic primer;
     * Filler primer;
     * Paint in satin white and black;
@@ -43,41 +44,42 @@
 
 And most of all, a lot of time.
 
-STEP 3: START PRINTING
-First things first you will need to start printing. You can download all the needed parts from the thingiverse page:
-I have put two zip files in the download, one for a moving arm, and one for a stationary arm.
+## STEP 1: Printing
+
+First things first you will need to start printing. You can download all the needed parts from this page:
+* GLaDONN moving[SLD]() [STL]()
+* GLaDONN stationary [SLD]() [STL]()
 
 I have oriented the parts the way that they were designed to be printed. Feel free to rotate the parts if you find a better way to print them. You will need:
 
-4 ring open + top covers
-2 ring fan in + top covers
-2 ring fan out + top covers
-1 base
-1 mounting plate
-1 helical gear 2M 10T
-1 helical gear 2M 17T
-1 Main pivot tube
-1 Main pivot back
-1 Main pivot internals
-1 Moving arm
-1 rotation
-1 Head
-1 pushrod head
-1 pushrod large
-1 servoclamp
-1 wireblock top left
-1 wireblock top right
-2 wireblock small 1
-2 wireblock small 2
-1 wireblock large 1
-1 wireblock large 2
+* 4 ring open + top covers
+* 2 ring fan in + top covers
+* 2 ring fan out + top covers
+* 1 base
+* 1 mounting plate
+* 1 helical gear 2M 10T
+* 1 helical gear 2M 17T
+* 1 Main pivot tube
+* 1 Main pivot back
+* 1 Main pivot internals
+* 1 Moving arm
+* 1 rotation
+* 1 Head
+* 1 pushrod head
+* 1 pushrod large
+* 1 servoclamp
+* 1 wireblock top left
+* 1 wireblock top right
+* 2 wireblock small 1
+* 2 wireblock small 2
+* 1 wireblock large 1
+* 1 wireblock large 2
 
 You will need between 40 and 60 (!) hours of printing to get all the parts done. Also you will need between 2kg and 3kg of material to print all of the parts. I had to find out the crummy way that just 1kg of material will not print all of the parts.
 
-Top tip, If a spool is too big to fit on a standard up spool holder, you can use a box and a piece of rod to make your own custom spool holder.
+## STEP 2: Sand, Prime and Paint the parts
 
-STEP 4: (OPTIONAL) SAND, PRIME AND PAINT THE PARTS
-To make your own personal GlaDOS look extra awesome, you will need to sand and paint the printed parts. This will remove most of the visible printing lines and give all of the parts the right color
+To make your own personal GlaDOS look extra awesome, you will need to sand and paint the printed parts. This will remove most of the visible printing lines and give all of the parts the right color.
 
 Start by sanding or filing down the lines that a 3D printer makes. This will make it easier to fill the final rough spots with filler primer. At this point you won't need to make the parts perfectly smooth, the filler will do that. All you need to do is get the worst of the rough spots of.
 
@@ -87,15 +89,17 @@ Degrease all of the parts and then apply plastic primer to make the following la
 
 Next you will need to apply several coats of filler primer. you can give spots that are particularly rough an extra layer, so that you will have more filler to smooth the part.
 
-Next you will need to sand the layer of filler smooth. I used wet sanding because it gives a smoother finish. Don't sand off till you see printed material. than you have sanded too deep and it will look rough again.
+Next you will need to sand the layer of filler smooth. I used wet sanding because it gives a smoother finish. Don't sand off till you see printed material. Then you have sanded too deep and it will look rough again.
 
 Repeat filling and sanding until you reach the desired smoothness.
 
-For painting, you will need white paint and black paint. Now GlaDOS is not black, she is an of black color (or a very dark gray for the lighter people among us). To make the gray, mix a large batch of the black paint with a splash of white paint. All you need to do is lighten it a teeny tiny bit. A 1:10 or 1:15 will probably do. Just keep adding tiny splashes of white until the color is right. If you try to make the gray in one try, it will probably end up to light, and making it darker is a lot harder than making it lighter.
+For painting, you will need white paint and black paint. Now GlaDOS is not black, she is an of black color (or a very dark gray for the lighter people among us). To make the gray, mix a large batch of the black paint with a splash of white paint. All you need to do is lighten it a tiny bit. A 1:10 or 1:15 will probably do. Just keep adding tiny splashes of white until the color is right. If you try to make the gray in one try, it will probably end up to light, and making it darker is a lot harder than making it lighter.
 
 I painted the white first because black covers white better than white covers black. I have also added a few renders to the pictures to give you an idea what parts to paint what colors.
-STEP 5: ASSEMBLE THE BASE
-Use a M8 bolt and several washers to pressfit both 608 bearings in the base. You might hear the base crack a little. The bearings need to fit tight, but don't need to jam. If there is too little room, file the holes a bit to make more space.
+
+## Step 3: Assemble the base
+
+Use a M8 bolt and several washers to pressfit both 608 bearings into the base. You might hear the base crack a little. The bearings need to fit tight, but don't need to jam. If there is too little room, file the holes a bit to make more space.
 
 Assemble driver gear by screwing on the round servo plate to the large drive gear with 4 small screws.
 
@@ -103,24 +107,26 @@ Modify the servo so it fits. Due to some mis-engineering, The normal servo needs
 
 Place servo in the base. There are holes to mount the servo.
 
-Mount the 40mm fans in the 2 ring pieces with 4 M4 countersunk screws each. The fans I used were self tapping, so no nuts were necessary. The fans will keep the air moving past the leds.
+(Mount the 40mm fans in the 2 ring pieces with 4 M4 countersunk screws each. The fans I used were self tapping, so no nuts were necessary. The fans will keep the air moving past the LEDs.)
 
 Add ring pieces to the base by putting 8 nuts in the openings of all the ring pieces. 8 M4 cylindrical head screws will keep the ring pieces attached to the base.
 
-Wire the leds in groups of four. The leds need to be wired in series for the driver to power them. 2 groups of 4 leds are wired so that they for a chain of 8 leds, wired in serie. Both groups meet in the base twice, one time to chain them up, and one time to connect them to the power supply.
+Wire the LEDs in groups of four. The LEDs need to be wired in series for the driver to power them. 2 groups of 4 LEDs are wired so that they for a chain of 8 LEDs, wired in series. Both groups meet in the base twice, one time to chain them up, and one time to connect them to the power supply.
 
-Place the leds in the ring. I used epoxy glue to glue the leds in place.
+Place the LEDs in the ring. I used epoxy glue to glue the LEDs in place.
 
-Add heatsink to the backs of the leds. Use plenty of thermal plaster to glue the heatsinks to the leds.
+Add heatsink to the backs of the LEDs. Use plenty of thermal plaster to glue the heatsinks to the LEDs.
 
-Test the leds so you are sure that they work. You don't want to discover that some leds don't work when you have closed up the ring. (actually, this didn't even happen to me)
+Test the LEDs so you are sure that they work. You don't want to discover that some LEDs don't work when you have closed up the ring. (actually, this didn't even happen to me).
 
-Put all the top covers in place with M4 countersunk screws. the screws tap themselves in the ring. There is hardly any force on the screws, so no nuts are needed.
+Put all the top covers in place with M4 countersunk screws. The screws tap themselves in the ring. There is hardly any force on the screws, so no nuts are needed.
 
 Test again. You can never be too sure.
 
 The base is now finished.
-STEP 6: ASSEMBLE THE BODY OF GLADOS
+
+STEP 4: Assemble the body of GLaDONN
+
 Glue 2 M8 nuts in the tube. Use plenty of strong glue (such as 2 component epoxy glue) to glue the nuts in the tube. These will hold the full weight of the lamp.
 
 Attach tube to back with 2 M4 nuts, cut exactly to size.
