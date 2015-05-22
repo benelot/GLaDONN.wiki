@@ -2,7 +2,7 @@
 * Skills
     * Knowledge of electronics
     * Knowledge of c++ programming on micro controllers
-* Materials
+* Mechanical Materials
     * At least 2kg of 3D printing filament (note that in the picture you see a 1kg spool, trust me that that isn't enough);
     * 2 M3 countersunk screw (16mm);
     * 2 M3 self locking nut;
