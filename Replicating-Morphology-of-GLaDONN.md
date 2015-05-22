@@ -1,7 +1,9 @@
 ## Requirements
+
+To build the GLaDONN robot, you need to have a certain skill set, you need a 3D printer or access to one and you need to buy materials separated into mechanical materials, electronics and painting materials. Furthermore you need some tools to build everything together.
 * Skills
-    * Knowledge of electronics
-    * Knowledge of c++ programming on micro controllers
+    * Basic knowledge of digital electronics
+    * Knowledge of c++ programming on micro controllers and linux systems
 * Mechanical Materials
     * At least 2kg of 3D printing filament (note that in the picture you see a 1kg spool, trust me that that isn't enough);
     * 2 M3 countersunk screw (16mm);
@@ -27,11 +29,6 @@
     * 1 super LED (3W or 1W) in orange for the eye (I used a dialed down 3W to have less heat buildup);
     * 1 heatsink for the LED in the head;
     * Lots and lots and lots of wire, most of it black;
-* Tools
-    * A 3D printer
-    * Metal Files
-    * Soldering Iron
-    * Screwdrivers and other basic tools
 * Painting materials:
     * Wet and dry sandpaper (around 600 grit size);
     * paintbrushes in various sizes;
@@ -41,6 +38,11 @@
     * Paint in satin white and black;
     * masking tape
     * pieces of iron wire
+* Tools
+    * A 3D printer
+    * Metal Files
+    * Soldering Iron
+    * Screwdrivers and other basic tools
 
 And most of all, a lot of time.
 
