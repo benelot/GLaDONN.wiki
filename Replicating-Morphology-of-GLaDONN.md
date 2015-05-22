@@ -1,10 +1,10 @@
 ## Requirements
 
 To build the GLaDONN robot, you need to have a certain skill set, you need a 3D printer or access to one and you need to buy materials separated into mechanical materials, electronics and painting materials. Furthermore you need some tools to build everything together.
-* Skills
+* **Skills**
     * Basic knowledge of digital electronics
     * Knowledge of c++ programming on micro controllers and linux systems
-* Mechanical Materials
+* **Mechanical Materials**
     * At least 2kg of 3D printing filament (note that in the picture you see a 1kg spool, trust me that that isn't enough);
     * 2 M3 countersunk screw (16mm);
     * 2 M3 self locking nut;
@@ -16,7 +16,7 @@ To build the GLaDONN robot, you need to have a certain skill set, you need a 3D 
     * 1 M8 90mm piece of threaded rod;
     * 3 M8 washers;
     * (A bag of scavenged tiny screws from electronics or another source of tiny screws;)
-* Electronics
+* **Electronics**
     * 1 12V power source;
     * 2 40mm fans;
     * 8 super LEDs (3W or 1W) in the white of your choice (I used 3W warm white);
@@ -29,7 +29,7 @@ To build the GLaDONN robot, you need to have a certain skill set, you need a 3D 
     * 1 super LED (3W or 1W) in orange for the eye (I used a dialed down 3W to have less heat buildup);
     * 1 heatsink for the LED in the head;
     * Lots and lots and lots of wire, most of it black;
-* Painting materials:
+* **Painting materials**
     * Wet and dry sandpaper (around 600 grit size);
     * paintbrushes in various sizes;
     * Colors
@@ -38,7 +38,7 @@ To build the GLaDONN robot, you need to have a certain skill set, you need a 3D 
     * Paint in satin white and black;
     * masking tape
     * pieces of iron wire
-* Tools
+* **Tools**
     * A 3D printer
     * Metal Files
     * Soldering Iron
@@ -49,7 +49,7 @@ And most of all, a lot of time.
 ## STEP 1: Printing
 
 First things first you will need to start printing. You can download all the needed parts from this page:
-* GLaDONN moving[SLD]() [STL]()
+* GLaDONN moving [SLD]() [STL]()
 * GLaDONN stationary [SLD]() [STL]()
 
 I have oriented the parts the way that they were designed to be printed. Feel free to rotate the parts if you find a better way to print them. You will need:
@@ -99,7 +99,7 @@ For painting, you will need white paint and black paint. Now GlaDOS is not black
 
 I painted the white first because black covers white better than white covers black. I have also added a few renders to the pictures to give you an idea what parts to paint what colors.
 
-## STEO 3: Assemble the base
+## STEP 3: Assemble the base
 
 Use a M8 bolt and several washers to pressfit both 608 bearings into the base. You might hear the base crack a little. The bearings need to fit tight, but don't need to jam. If there is too little room, file the holes a bit to make more space.
 
@@ -137,7 +137,7 @@ Attach round servo plate to rotation. Be careful not to break the part. You migh
 
 Put wired LED in head (only if you want the eye to light up)
 
-Attach heatsink to the eye lED. This is just a precaution. The eye is powered with a fraction of the power of the main lights.
+Attach heatsink to the eye LED. This is just a precaution. The eye is powered with a fraction of the power of the main lights.
 
 Attach pushrod to head servo. You don't want to attach this pushrod when the servo is already glued in place.
 
@@ -181,14 +181,14 @@ Mount the mounting plate to a (preferably your own) ceiling. I modified the desi
 
 Attach wires and then attach the lamp to the mounting plate. You should now have a functioning GlaDOS lamp. Congratulations, your life is now a bit more awesome.
 
-STEP 7:  Enjoy
+## STEP 7:  Enjoy
 Putting all this effort in a project won't do you any good if you can't enjoy it.
 
 Sadly for me, I was hoping by now the arm would be moving properly. But having a fire hazard lighting my room wouldn't really make me comfortable. Safety above all. I still got an amazing lamp out of it.
 
 The lamp is more than sufficient to light my room. It is brighter than my previous store bought lamp. All I'm waiting for is some fat joke to come from the lamp.
 
-## Additional thoughta
+## Additional thoughts
 So many things have not gone the way I planned, that I can fill an entire instructable just with those lessons.
 
 Not testing the electronics was one of my bigger mistakes. Finding out that components just can't handle the power really sucks if you have the arm in final assembly and are two days until your deadline. I was never much for making an experimental setup, but these electronics where madness even to my standards.
